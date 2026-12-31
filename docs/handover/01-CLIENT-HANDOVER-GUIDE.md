@@ -13,9 +13,9 @@ Your website for **Roast & Ritual Coffee Co.** is live, mobile-friendly, and con
 
 | Resource | URL | Purpose |
 | -------- | --- | ------- |
-| **Live Website** | `https://<your-domain-or-github-pages-url>` | Public site your customers visit |
-| **API Health Check** | `https://api.<your-domain>/api/health` | Shows `ok` when server & database are healthy |
-| **Source Code (GitHub)** | `https://github.com/<client-org>/<repo-name>` | Master copy of your website code |
+| **Live Website** | `https://dharneshbaala.github.io/samplecoffeewebsite/` | Public site your customers visit |
+| **API Health Check** | `https://api.<your-domain>/api/health` | Shows `ok` when backend & database are connected |
+| **Source Code (GitHub)** | `https://github.com/DharneshBaala/samplecoffeewebsite` | Master copy of your website code |
 | **Frontend Hosting** | Vercel / Netlify / GitHub Pages Dashboard | Controls live site deployments & domain |
 | **Backend Hosting** | Render / Railway Dashboard | Runs your contact form & menu API |
 | **Database** | MongoDB Atlas Dashboard | Safely stores menu items & customer inquiries |

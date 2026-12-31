@@ -2,6 +2,9 @@
 
 Production-ready freelance deliverable for **Roast & Ritual Coffee Co.**, structured as a clean two-package MERN application with a complete **Professional Freelancer Client Handover Kit** in [`docs/handover/`](./docs/handover/).
 
+- **Live Preview (GitHub Pages):** https://dharneshbaala.github.io/samplecoffeewebsite/
+- **Repository:** https://github.com/DharneshBaala/samplecoffeewebsite
+
 ## Project Structure
 
 ```text

@@ -11,8 +11,8 @@
 - **Client:** `<Client Legal Name / Business Name>`
 - **Developer / Freelancer:** `<Your Full Name / Studio>`
 - **Handover Date:** `<YYYY-MM-DD>`
-- **Production URL:** `<https://...>`
-- **Repository URL:** `<https://github.com/...>`
+- **Production URL:** `https://dharneshbaala.github.io/samplecoffeewebsite/`
+- **Repository URL:** `https://github.com/DharneshBaala/samplecoffeewebsite`
 
 ### Deliverables Completed
 - [x] Responsive React + Vite website (`Hero`, `Story`, `Interactive Menu`, `Inquiry Form`, `Footer`)

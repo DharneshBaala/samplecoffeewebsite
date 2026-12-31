@@ -11,8 +11,8 @@ Hi `<Client First Name>`,
 Exciting milestone — your new **Roast & Ritual** website is complete, tested, and ready for full handover!
 
 ### 1. Live Links
-- **Live Website:** `<https://your-live-url>`
-- **Source Code Repository:** `<https://github.com/client-org/roast-and-ritual>`
+- **Live Website:** `https://dharneshbaala.github.io/samplecoffeewebsite/`
+- **Source Code Repository:** `https://github.com/DharneshBaala/samplecoffeewebsite`
 - **5-Minute Video Walkthrough:** `<https://www.loom.com/share/...>` *(covers how to view the site, manage accounts, and request future updates)*
 
 ### 2. Documentation Included (in `docs/handover/`)
