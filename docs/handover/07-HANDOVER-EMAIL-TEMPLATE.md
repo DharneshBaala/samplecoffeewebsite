@@ -11,7 +11,7 @@ Hi `<Client First Name>`,
 Exciting milestone — your new **Roast & Ritual** website is complete, tested, and ready for full handover!
 
 ### 1. Live Links
-- **Live Website:** `https://dharneshbaala.github.io/samplecoffeewebsite/`
+- **Live Website:** `https://roast-and-ritual-coffee-delta.vercel.app`
 - **Source Code Repository:** `https://github.com/DharneshBaala/samplecoffeewebsite`
 - **5-Minute Video Walkthrough:** `<https://www.loom.com/share/...>` *(covers how to view the site, manage accounts, and request future updates)*
 

@@ -2,7 +2,8 @@
 
 Production-ready freelance deliverable for **Roast & Ritual Coffee Co.**, structured as a clean two-package MERN application with a complete **Professional Freelancer Client Handover Kit** in [`docs/handover/`](./docs/handover/).
 
-- **Live Preview (GitHub Pages):** https://dharneshbaala.github.io/samplecoffeewebsite/
+- **Live Full-Stack App (Vercel):** https://roast-and-ritual-coffee-delta.vercel.app
+- **API Health Check:** https://roast-and-ritual-coffee-delta.vercel.app/api/health
 - **Repository:** https://github.com/DharneshBaala/samplecoffeewebsite
 
 ## Project Structure

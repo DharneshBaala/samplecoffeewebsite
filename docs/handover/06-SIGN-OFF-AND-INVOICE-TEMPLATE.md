@@ -11,7 +11,7 @@
 - **Client:** `<Client Legal Name / Business Name>`
 - **Developer / Freelancer:** `<Your Full Name / Studio>`
 - **Handover Date:** `<YYYY-MM-DD>`
-- **Production URL:** `https://dharneshbaala.github.io/samplecoffeewebsite/`
+- **Production URL:** `https://roast-and-ritual-coffee-delta.vercel.app`
 - **Repository URL:** `https://github.com/DharneshBaala/samplecoffeewebsite`
 
 ### Deliverables Completed

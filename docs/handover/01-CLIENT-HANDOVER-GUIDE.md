@@ -13,8 +13,8 @@ Your website for **Roast & Ritual Coffee Co.** is live, mobile-friendly, and con
 
 | Resource | URL | Purpose |
 | -------- | --- | ------- |
-| **Live Website** | `https://dharneshbaala.github.io/samplecoffeewebsite/` | Public site your customers visit |
-| **API Health Check** | `https://api.<your-domain>/api/health` | Shows `ok` when backend & database are connected |
+| **Live Website** | `https://roast-and-ritual-coffee-delta.vercel.app` | Public site your customers visit |
+| **API Health Check** | `https://roast-and-ritual-coffee-delta.vercel.app/api/health` | Shows `ok` when backend & database are connected |
 | **Source Code (GitHub)** | `https://github.com/DharneshBaala/samplecoffeewebsite` | Master copy of your website code |
 | **Frontend Hosting** | Vercel / Netlify / GitHub Pages Dashboard | Controls live site deployments & domain |
 | **Backend Hosting** | Render / Railway Dashboard | Runs your contact form & menu API |
