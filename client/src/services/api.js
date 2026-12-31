@@ -1,15 +1,18 @@
 import { FALLBACK_MENU_ITEMS } from "../data/fallbackMenu.js";
 
-const API_BASE = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");
+const RAW_API_URL = (import.meta.env.VITE_API_URL || "").trim();
+const HAS_API = Boolean(RAW_API_URL);
+// Support VITE_API_URL="/" for same-origin full-stack deployments (e.g., Vercel)
+const API_BASE = RAW_API_URL === "/" ? "" : RAW_API_URL.replace(/\/$/, "");
 
 export async function fetchMenuItems() {
-  if (!API_BASE) {
+  if (!HAS_API) {
     return { items: FALLBACK_MENU_ITEMS, source: "static" };
   }
 
   try {
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 3500);
+    const timeout = setTimeout(() => controller.abort(), 5000);
     const res = await fetch(`${API_BASE}/api/menu`, { signal: controller.signal });
     clearTimeout(timeout);
 
@@ -26,7 +29,7 @@ export async function fetchMenuItems() {
 }
 
 export async function submitInquiry(payload) {
-  if (!API_BASE) {
+  if (!HAS_API) {
     return {
       ok: true,
       mode: "preview",

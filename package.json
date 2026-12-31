@@ -2,6 +2,7 @@
   "name": "roast-and-ritual",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "Roast & Ritual specialty coffee roastery website (MERN stack) with complete freelance client handover kit",
   "scripts": {
     "install:all": "npm --prefix client install && npm --prefix server install",
@@ -10,6 +11,14 @@
     "build:client": "npm --prefix client run build",
     "seed": "npm --prefix server run seed",
     "start:server": "npm --prefix server start"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "mongoose": "^9.14.2"
   },
   "engines": {
     "node": ">=18.0.0"
